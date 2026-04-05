@@ -4,9 +4,7 @@ import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 
 class ApiService {
-  // Your computer's LAN IP — phone must be on the same WiFi network.
-  // Update this if your IP changes.
-  static const _serverHost = '192.168.1.25';
+  static const _serverHost = '13.201.4.144';
 
   late final Dio _dio;
 
@@ -20,9 +18,8 @@ class ApiService {
   }
 
   static String get _baseUrl {
-    if (kIsWeb) return 'http://localhost:8080';
-    if (Platform.isAndroid) return 'http://$_serverHost:8080';
-    return 'http://localhost:8080';
+    if (kIsWeb) return 'http://$_serverHost';
+    return 'http://$_serverHost';
   }
 
   Future<Response> registerUser({
@@ -64,8 +61,6 @@ class ApiService {
   }
 
   static String get wsBaseUrl {
-    if (kIsWeb) return 'ws://localhost:8080';
-    if (Platform.isAndroid) return 'ws://$_serverHost:8080';
-    return 'ws://localhost:8080';
+    return 'ws://$_serverHost';
   }
 }
