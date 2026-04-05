@@ -1,0 +1,29 @@
+# Flutter
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Go
+backend/bin/
+backend/*.exe
+
+# Environment files — NEVER commit these
+.env
+**/.env
+*.env
+.env.production
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.backup
+backend/config/firebase-service-account.json
